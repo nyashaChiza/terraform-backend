@@ -64,13 +64,14 @@ def generate_next_session_genai(
 
 
     # Call Gemini API
-    # gemini-2.0-flash is typically faster + more latency-consistent than
-    # 2.5-flash-lite for structured-JSON generation tasks like this one.
+    # gemini-2.5-flash: current stable flash model. (gemini-2.0-flash was
+    # retired — the API returns 404 "no longer available" for it.) It is a
+    # good fit for this structured-JSON task, and
     # `response_mime_type=application/json` enforces JSON output server-side,
     # which lets us drop a lot of the "STRICT RULES" prompt boilerplate
     # (saving ~100 input tokens AND reducing output retries from the model).
     response = client.models.generate_content(
-        model='gemini-2.0-flash',
+        model='gemini-2.5-flash',
         contents={'text': prompt},
         config={
             'temperature': 0,
