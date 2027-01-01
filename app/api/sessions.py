@@ -69,6 +69,8 @@ def get_latest_planned_session(
     response_model=list[PlannedSessionOut],
 )
 def list_completed_sessions(
+    limit: int = Query(20, ge=1, le=100),
+    offset: int = Query(0, ge=0),
     db: Session = Depends(get_db),
     current_user: User = Depends(get_current_user),
 ):
@@ -76,6 +78,8 @@ def list_completed_sessions(
         db=db,
         user_id=current_user.id,
         status=SessionStatus.COMPLETED,
+        limit=limit,
+        offset=offset,
     )
 
 @router.get(

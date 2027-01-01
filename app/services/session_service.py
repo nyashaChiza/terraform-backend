@@ -76,6 +76,8 @@ class SessionService:
         *,
         user_id: int,
         status: Optional[SessionStatus] = None,
+        limit: Optional[int] = None,
+        offset: int = 0,
     ) -> List[SessionModel]:
         q = (
             db.query(SessionModel)
@@ -89,7 +91,16 @@ class SessionService:
         if status:
             q = q.filter(SessionModel.status == status)
 
-        return q.order_by(SessionModel.created.desc()).all()
+        q = q.order_by(SessionModel.created.desc())
+
+        # Optional paging — callers that omit `limit` get the full list
+        # (preserves existing behaviour for /latest and status listing).
+        if offset:
+            q = q.offset(offset)
+        if limit is not None:
+            q = q.limit(limit)
+
+        return q.all()
 
     @staticmethod
     def get_session_by_id(
