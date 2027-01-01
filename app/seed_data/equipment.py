@@ -17,6 +17,15 @@ EQUIPMENT_SEED_DATA = [
     {"name": "Abdominal Crunch Machine","category": "machine", "is_bodyweight": False},
     {"name": "Hip Abductor Machine",    "category": "machine", "is_bodyweight": False},
     {"name": "Back Extension Machine",  "category": "machine", "is_bodyweight": False},
+    {"name": "Smith Machine",           "category": "machine", "is_bodyweight": False},
+    {"name": "Hack Squat Machine",      "category": "machine", "is_bodyweight": False},
+    {"name": "T-Bar Row Machine",       "category": "machine", "is_bodyweight": False},
+    {"name": "Chest-Supported Row Machine","category": "machine", "is_bodyweight": False},
+    {"name": "Assisted Pull-Up/Dip Machine","category": "machine", "is_bodyweight": False},
+    {"name": "Calf Raise Machine",      "category": "machine", "is_bodyweight": False},
+    {"name": "Preacher Curl Machine",   "category": "machine", "is_bodyweight": False},
+    {"name": "Rotary Torso Machine",    "category": "machine", "is_bodyweight": False},
+    {"name": "Incline Chest Press Machine","category": "machine", "is_bodyweight": False},
 
     # ── Free Weights ─────────────────────────────────────────
     {"name": "Barbell",     "category": "free_weight", "is_bodyweight": False},
