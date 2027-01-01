@@ -10,4 +10,9 @@ OPENAI_API_KEY=
 OPENROUTER_API_KEY=
 ADMIN_ACTION_KEY=
 
+# Cloudinary — get these from your Cloudinary dashboard > Settings > API Keys
+CLOUDINARY_CLOUD_NAME=
+CLOUDINARY_API_KEY=
+CLOUDINARY_API_SECRET=
+
 
