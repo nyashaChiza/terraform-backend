@@ -54,4 +54,40 @@ EXERCISE_SEED_DATA = [
     {"name": "Burpee",          "primary_muscle": "Legs",      "secondary_muscles": ["Chest","Core"],      "stress_level": "High",   "equipment_category": "bodyweight"},
     {"name": "Mountain Climber","primary_muscle": "Core",      "secondary_muscles": ["Legs"],              "stress_level": "Medium", "equipment_category": "bodyweight"},
     {"name": "Glute Bridge",    "primary_muscle": "Legs",      "secondary_muscles": ["Core"],              "stress_level": "Low",    "equipment_category": "bodyweight"},
+
+    # ── Added: more bench press variations ────────────────────────────────────
+    {"name": "Incline Barbell Bench Press",  "primary_muscle": "Chest",     "secondary_muscles": ["Shoulders","Arms"], "stress_level": "High",   "equipment_category": "free_weight"},
+    {"name": "Decline Barbell Bench Press",  "primary_muscle": "Chest",     "secondary_muscles": ["Arms"],             "stress_level": "High",   "equipment_category": "free_weight"},
+    {"name": "Flat Dumbbell Bench Press",    "primary_muscle": "Chest",     "secondary_muscles": ["Shoulders","Arms"], "stress_level": "High",   "equipment_category": "free_weight"},
+    {"name": "Incline Dumbbell Bench Press", "primary_muscle": "Chest",     "secondary_muscles": ["Shoulders","Arms"], "stress_level": "High",   "equipment_category": "free_weight"},
+    {"name": "Smith Machine Bench Press",    "primary_muscle": "Chest",     "secondary_muscles": ["Shoulders","Arms"], "stress_level": "High",   "equipment_category": "machine"},
+    {"name": "Incline Chest Press (Machine)","primary_muscle": "Chest",     "secondary_muscles": ["Shoulders"],        "stress_level": "Medium", "equipment_category": "machine"},
+
+    # ── Added: more back exercises ────────────────────────────────────────────
+    {"name": "T-Bar Row",                    "primary_muscle": "Back",      "secondary_muscles": ["Arms"],             "stress_level": "High",   "equipment_category": "free_weight"},
+    {"name": "Pendlay Row",                  "primary_muscle": "Back",      "secondary_muscles": ["Arms"],             "stress_level": "High",   "equipment_category": "free_weight"},
+    {"name": "Single-Arm Dumbbell Row",      "primary_muscle": "Back",      "secondary_muscles": ["Arms"],             "stress_level": "Medium", "equipment_category": "free_weight"},
+    {"name": "Chest-Supported Row (Machine)","primary_muscle": "Back",      "secondary_muscles": ["Arms"],             "stress_level": "Medium", "equipment_category": "machine"},
+    {"name": "Assisted Pull-Up (Machine)",   "primary_muscle": "Back",      "secondary_muscles": ["Arms"],             "stress_level": "Medium", "equipment_category": "machine"},
+    {"name": "Close-Grip Lat Pulldown",      "primary_muscle": "Back",      "secondary_muscles": ["Arms"],             "stress_level": "Medium", "equipment_category": "cable"},
+    {"name": "Straight-Arm Pulldown (Cable)","primary_muscle": "Back",      "secondary_muscles": [],                   "stress_level": "Medium", "equipment_category": "cable"},
+    {"name": "Shoulder Shrug (Dumbbell)",    "primary_muscle": "Back",      "secondary_muscles": ["Shoulders"],        "stress_level": "Low",    "equipment_category": "free_weight"},
+
+    # ── Added: overhead tricep extensions + more arm work ─────────────────────
+    {"name": "Overhead Tricep Extension (Dumbbell)","primary_muscle": "Arms","secondary_muscles": [],                  "stress_level": "Medium", "equipment_category": "free_weight"},
+    {"name": "Overhead Tricep Extension (Cable)",   "primary_muscle": "Arms","secondary_muscles": [],                  "stress_level": "Medium", "equipment_category": "cable"},
+    {"name": "Overhead Rope Extension (Cable)",     "primary_muscle": "Arms","secondary_muscles": [],                  "stress_level": "Medium", "equipment_category": "cable"},
+    {"name": "Skull Crushers (EZ Bar)",      "primary_muscle": "Arms",      "secondary_muscles": [],                   "stress_level": "Medium", "equipment_category": "free_weight"},
+    {"name": "Close-Grip Bench Press",       "primary_muscle": "Arms",      "secondary_muscles": ["Chest"],            "stress_level": "High",   "equipment_category": "free_weight"},
+    {"name": "Preacher Curl (Machine)",      "primary_muscle": "Arms",      "secondary_muscles": [],                   "stress_level": "Medium", "equipment_category": "machine"},
+    {"name": "Hammer Curl (Dumbbell)",       "primary_muscle": "Arms",      "secondary_muscles": [],                   "stress_level": "Low",    "equipment_category": "free_weight"},
+
+    # ── Added: core ───────────────────────────────────────────────────────────
+    {"name": "Rotary Torso (Machine)",       "primary_muscle": "Core",      "secondary_muscles": ["Back"],             "stress_level": "Medium", "equipment_category": "machine"},
+
+    # ── Added: more leg machines ──────────────────────────────────────────────
+    {"name": "Hack Squat (Machine)",         "primary_muscle": "Legs",      "secondary_muscles": ["Core"],             "stress_level": "High",   "equipment_category": "machine"},
+    {"name": "Smith Machine Squat",          "primary_muscle": "Legs",      "secondary_muscles": ["Core"],             "stress_level": "High",   "equipment_category": "machine"},
+    {"name": "Seated Calf Raise (Machine)",  "primary_muscle": "Legs",      "secondary_muscles": [],                   "stress_level": "Low",    "equipment_category": "machine"},
+    {"name": "Standing Calf Raise (Machine)","primary_muscle": "Legs",      "secondary_muscles": [],                   "stress_level": "Low",    "equipment_category": "machine"},
 ]
